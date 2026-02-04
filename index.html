@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AS studio's · Танцевальная студия</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="header-site">
+        <div class="logo">
+          <img src="img/LOGO.png" alt="AS studio's logo" width="50" />
+          <span class="logo-text">AS studio's</span>
+        </div>
+
+        <div class="navbar">
+          <nav>
+            <a class="is-active" href="index.html">Home</a>
+            <a href="index2.html">Catalog</a>
+            <a href="index3.html">About us</a>
+          </nav>
+        </div>
+
+        <div class="link-contact">
+          <a href="#" aria-label="Telegram">
+            <img src="img/TG.png" width="36" alt="Telegram" />
+          </a>
+          <a href="#" aria-label="Instagram">
+            <img src="img/INST.png" width="36" alt="Instagram" />
+          </a>
+          <a href="#" aria-label="Behance">
+            <img src="img/Group 5.png" width="36" alt="Behance" />
+          </a>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-text">
+          <p class="kicker">Dance studio · танцевальные истории</p>
+          <h1>
+            AS studio's
+            <span>Мы создаем сильные постановки и живые эмоции.</span>
+          </h1>
+          <p class="hero-copy">
+            Постановка номеров, тренировки и поддержка для артистов,
+            команд и сольных исполнителей.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="index2.html">Смотреть каталоги</a>
+            <a class="btn ghost" href="index3.html">О студии</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="img/FIGURE.png" alt="Studio abstract shape" />
+          <div class="glass-card">
+            <h3>Ближайшие наборы</h3>
+            <p>Запись открыта</p>
+            <span>12+ программ · 4 направления</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section features">
+        <div class="section-head">
+          <h2>Что мы делаем</h2>
+          <p>Сцена, хореография и сильная подача.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Хореография</h3>
+            <p>Постановка для сольных артистов и команд.</p>
+          </article>
+          <article class="card">
+            <h3>Тренировки</h3>
+            <p>Техника, выносливость и сценическая уверенность.</p>
+          </article>
+          <article class="card">
+            <h3>Сцена</h3>
+            <p>Подготовка к выступлениям и конкурсам.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split">
+        <div>
+          <h2>Атмосфера студии</h2>
+          <p>
+            Прозрачная структура занятий, уютное пространство и командный дух.
+            Комфортно для новичков и опытных танцоров.
+          </p>
+          <p class="ru">Ритм, дисциплина и вдохновение в каждой тренировке.</p>
+        </div>
+        <div class="stats">
+          <div>
+            <strong>6</strong>
+            <span>лет работы</span>
+          </div>
+          <div>
+            <strong>240+</strong>
+            <span>занятий проведено</span>
+          </div>
+          <div>
+            <strong>4.9</strong>
+            <span>средний рейтинг</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <h2>Готовы танцевать?</h2>
+        <p>Расскажите цель — мы подберем программу.</p>
+        <a class="btn primary" href="#">Записаться</a>
+      </section>
+
+      <section class="section booking">
+        <div class="section-head">
+          <h2>Запись на занятия</h2>
+          <p>Оставьте заявку — свяжемся и подберем формат.</p>
+        </div>
+        <form class="booking-form" action="mailto:hello@as-studio.com" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" placeholder="Ваше имя" required />
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required />
+          </div>
+          <div class="field">
+            <label for="style">Направление</label>
+            <select id="style" name="style" required>
+              <option value="">Выберите стиль</option>
+              <option value="contemporary">Contemporary</option>
+              <option value="hiphop">Hip-Hop</option>
+              <option value="heels">Heels</option>
+              <option value="jazzfunk">Jazz Funk</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="level">Уровень</label>
+            <select id="level" name="level" required>
+              <option value="">Ваш уровень</option>
+              <option value="beginner">Начинающий</option>
+              <option value="mid">Средний</option>
+              <option value="pro">Продвинутый</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="message">Комментарий</label>
+            <textarea id="message" name="message" rows="4" placeholder="Цель, пожелания, удобное время"></textarea>
+          </div>
+          <button class="btn primary" type="submit">Отправить заявку</button>
+        </form>
+        <p class="ru">Форма откроет ваш почтовый клиент. Почту можно заменить в `index.html`.</p>
+      </section>
+
+      <footer class="footer">
+        <p>AS studio's · Dance studio</p>
+        <p class="ru">Танцуем со смыслом и стилем.</p>
+      </footer>
+    </div>
+  </body>
+</html>
